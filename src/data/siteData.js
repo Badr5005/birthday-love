@@ -1,6 +1,6 @@
-/**
+/**   
  * ============================================================================
- *  siteData.js — the only file you need to edit to personalise this website.
+ *  siteData.js 
  * ============================================================================
  *
  *  Change the names, date, photos, letters, memories and wishes below.
@@ -29,17 +29,17 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: 'Denise',
+  shortName: 'DenDen',
+  age: 17,
+  birthday: '14 December',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: 'A portrait of denise',
 };
 
 export const sender = {
-  name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  name: 'Badr',
+  signature: 'Your husben, badr',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,16 +47,16 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
+  from: 'me',
+  date: '14 · 12 · 2026',
   greeting: `My dearest ${person.name},`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
+    'Happy 17th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
     'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.<3',
   ],
   closing: 'Always in your corner,',
-  signature: 'Rajib',
+  signature: 'Badr',
   stamp,
 };
 
@@ -67,13 +67,13 @@ export const littleLetter = {
 export const bigLetter = {
   coverTo: `Dear ${person.name}`,
   coverTitle: 'Happy Birthday!',
-  coverSubtitle: 'A purr-fect message just for you... 💌',
+  coverSubtitle: 'A purrfect message just for you... 💌',
   heading: 'To You!',
   paragraphs: [
-    `Happy Birthday, ${person.name} ❤️`,
+    `Happy Birthday, ${person.name} 🖤`,
     'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
     'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthdayyy. mwa.',
   ],
   signature: sender.signature,
 };
@@ -83,13 +83,13 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
+  'Wish you the happiest birthdayyyyy',
+  'One picture from you can change my whole day, my whole mood, my whole heartbeat XP.',
+  'Even through screens and pixels, your laugh reaches me like sunlight through a window .. warm, real, and impossible to forget.',
   'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
   'Our messages might travel through wires, but every word you send lands straight in my heart.',
   'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
+  'You turned an ordinary day into a memory my heart refuses to forget <3. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
   'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
 ];
 
@@ -113,15 +113,15 @@ export const memories = [
   {
     title: 'The first hello',
     date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
+    caption: 'A simple hi that turned into the best part of my days.',
     image: person.photo,
     imageAlt: person.photoAlt,
     imageFit: 'cover',
   },
   {
-    title: 'Late-night talks',
-    date: '2 a.m. club',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
+    title: 'our lil moments',
+    date: 'The moments that matter',
+    caption: 'little conversations, random laughs, silly jokes, and memories that made ordinary days special',
     image: mewmew,
     imageAlt: 'A tiny cat holding a heart',
     imageFit: 'contain',
@@ -129,7 +129,7 @@ export const memories = [
   {
     title: 'You + me',
     date: 'Our favourite equation',
-    caption: 'Two little cats, one very big feeling. It has always been us.',
+    caption: 'Two little cats, one very big feeling. It has always been us.(you orens)',
     image: '/stickers/cat-hugging.webp',
     imageAlt: 'Two kittens hugging',
     imageFit: 'contain',
@@ -137,7 +137,7 @@ export const memories = [
   {
     title: 'Flowers for you',
     date: 'Just because',
-    caption: 'A tiny bouquet for the girl who makes absolutely everything bloom.',
+    caption: 'Some roses for the girl who makes absolutely everything bloom.',
     image: '/stickers/sticker-3.webp',
     imageAlt: 'Pressed flower bouquet sticker',
     imageFit: 'contain',
@@ -146,14 +146,14 @@ export const memories = [
     title: 'The little things',
     date: 'Kept on purpose',
     caption: 'Songs, screenshots, inside jokes, and moments I kept because they were ours.',
-    image: heartLetter,
+    image: '/stickers/memorie.webp',
     imageAlt: 'A fabric heart with a stitched arrow',
     imageFit: 'cover',
   },
   {
     title: 'Your main-character era',
     date: `Turning ${person.age}`,
-    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
+    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.(but no brain)',
     image: '/stickers/cat-glasses.webp',
     imageAlt: 'A cat wearing glasses and a bow',
     imageFit: 'contain',
@@ -177,18 +177,18 @@ export const timeline = [
   },
   {
     date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    title: 'endless texts :D',
+    text: 'Random memes, silly updates and paragraphs about nothing. Somehow, seeing your name pop up on my screen became the best part of my day.',
   },
   {
     date: 'A favourite chapter',
     title: 'The first “I love you”',
-    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.',
+    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.(i love u too my anklebiter',
   },
   {
     date: person.birthday,
     title: `Today — your ${person.age}th birthday`,
-    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
+    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful (like u).',
     highlight: true,
   },
 ];
@@ -200,11 +200,11 @@ export const timeline = [
 export const reasons = [
   {
     front: 'Your smile',
-    back: 'It arrives before you even say a word — and somehow fixes the whole day.',
+    back: 'It arrives before you even say a word .. and somehow fixes the whole day.(send more selfiesss plsss)',
   },
   {
-    front: 'Your laugh',
-    back: 'Loud, ridiculous, contagious. My favourite sound in any room.',
+    front: 'Your heart',
+    back: 'You care so deeply about the people around you, ant it makes everyone feel so safe and seen',
   },
   {
     front: 'Your kindness',
@@ -219,8 +219,8 @@ export const reasons = [
     back: 'Everything feels calmer, softer, and a little more like home when you are around.',
   },
   {
-    front: 'Your dreams',
-    back: 'The way you light up when you talk about them is proof that the future is lucky to have you.',
+    front: 'Your energy',
+    back: 'you bring such a bright, warm vibe, cute and also funnny',
   },
 ];
 
@@ -232,7 +232,7 @@ export const wishes = [
   'Every door you knock on opening into something better than you imagined.',
   'A life that feels as beautiful as the way you make other people feel.',
   'More laughter than your ribs can handle, and someone always there to catch you.',
-  'A front-row seat to every dream you have been quietly working toward.',
+  'Stay together and live happily',
 ];
 
 /* ---------------------------------------------------------------------------
@@ -243,5 +243,5 @@ export const scrapbook = {
   title: 'Our Scrapbook',
   intro:
     'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes, and the stickers I could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers.',
+  footer: 'Made with love, a little bit of code, and far too many stickers.XP',
 };
